@@ -11,7 +11,18 @@ services:
       - ./backend:/var/www
     networks:
       - saas-network
-
+  nginx:
+      image: nginx:alpine
+      container_name: saas-nginx
+      ports:
+        - "8000:80"
+      volumes:
+        - ./backend:/var/www
+        - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+      networks:
+        - saas-network
+      depends_on:
+        - api
   # DB
   db:
     image: postgres:15-alpine
