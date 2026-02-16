@@ -1,11 +1,38 @@
+# IDEs e Sistema Operacional
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+*.swp
+
+# Docker
 .docker-data/
-node_modules/
-vendor/
-.env
-*/node_modules/
-*/vendor/
-*/.env
+
+# --- BACKEND (Laravel) ---
+backend/vendor/
+backend/.env
+backend/storage/*.key
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*.log
+backend/bootstrap/cache/*.php
+backend/public/storage
+backend/database/*.sqlite
+
+# --- FRONTEND (Next.js) ---
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel
+
+# Logs de Erros de Pacotes
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
