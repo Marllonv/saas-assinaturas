@@ -1,0 +1,11 @@
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.docker-data/
+node_modules/
+vendor/
+.env
+*/node_modules/
+*/vendor/
+*/.env
